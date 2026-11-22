@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-15T16:20:13+00:00",
+  "checkedAt": "2026-11-22T17:08:13+00:00",
   "explanation": "Checks transport accessibility only; not publication currency or scientific validity. 403/429 are publisher restrictions, not confirmed broken links.",
   "results": {
     "aap-febrile": {
@@ -151,8 +151,8 @@
       "http": 200
     },
     "s13": {
-      "status": "blocked",
-      "http": 403
+      "status": "reachable",
+      "http": 200
     },
     "s14": {
       "status": "blocked",
